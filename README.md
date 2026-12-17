@@ -9,7 +9,7 @@ A fast bulk IBAN checksum validator in Node that reads one candidate per line an
 ## Run it
 
 ```sh
-node main.mjs < sample.txt
+node main.ts < sample.txt
 ```
 
 ---
